@@ -1,1 +1,6 @@
 스파르타 코딩 클럽 강의 최고!
+reset을 위한 dummy text1
+
+reset을 위한 dummy text2
+
+reset을 위한 dummy text3
